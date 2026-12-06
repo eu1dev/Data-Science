@@ -1,0 +1,50 @@
+category,genre,n_total,n_paid,n_free,price_modelled,status
+Games,Simulation,927,32,895,True,Eligible
+Games,Puzzle,925,30,895,True,Eligible
+Games,Casual,798,11,787,False,Eligible
+Games,Action,577,14,563,False,Eligible
+Games,Role Playing,522,105,417,True,Eligible
+Games,Adventure,458,35,423,True,Eligible
+Games,Arcade,378,14,364,False,Eligible
+Games,Educational,303,7,296,False,Eligible
+Games,Strategy,298,30,268,True,Eligible
+Games,Card,237,8,229,False,Eligible
+Games,Board,234,12,222,False,Eligible
+Games,Racing,188,,,,Insufficient data
+Games,Sports,175,,,,Insufficient data
+Games,Word,146,,,,Insufficient data
+Games,Trivia,92,,,,Insufficient data
+Games,Casino,86,,,,Insufficient data
+Games,Music,73,,,,Insufficient data
+Nongames,Tools,2204,63,2141,True,Eligible
+Nongames,Personalization,1472,77,1395,True,Eligible
+Nongames,Education,1449,32,1417,True,Eligible
+Nongames,Entertainment,1389,10,1379,False,Eligible
+Nongames,Finance,1090,7,1083,False,Eligible
+Nongames,Music & Audio,1078,21,1057,False,Eligible
+Nongames,Productivity,836,26,810,False,Eligible
+Nongames,Books & Reference,835,17,818,False,Eligible
+Nongames,Lifestyle,811,4,807,False,Eligible
+Nongames,Health & Fitness,790,8,782,False,Eligible
+Nongames,Photography,562,14,548,False,Eligible
+Nongames,Business,549,5,544,False,Eligible
+Nongames,Shopping,416,1,415,False,Eligible
+Nongames,Food & Drink,397,0,397,False,Eligible
+Nongames,Travel & Local,381,2,379,False,Eligible
+Nongames,Social,359,1,358,False,Eligible
+Nongames,Communication,354,5,349,False,Eligible
+Nongames,Sports,322,5,317,False,Eligible
+Nongames,News & Magazines,284,0,284,False,Eligible
+Nongames,Maps & Navigation,272,8,264,False,Eligible
+Nongames,Video Players & Editors,228,9,219,False,Eligible
+Nongames,Art & Design,217,7,210,False,Eligible
+Nongames,Medical,212,4,208,False,Eligible
+Nongames,Auto & Vehicles,134,,,,Insufficient data
+Nongames,Weather,115,,,,Insufficient data
+Nongames,House & Home,92,,,,Insufficient data
+Nongames,Dating,82,,,,Insufficient data
+Nongames,Parenting,56,,,,Insufficient data
+Nongames,Beauty,49,,,,Insufficient data
+Nongames,Comics,31,,,,Insufficient data
+Nongames,Events,31,,,,Insufficient data
+Nongames,Libraries & Demo,25,,,,Insufficient data

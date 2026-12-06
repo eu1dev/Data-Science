@@ -1,0 +1,12 @@
+step,n_apps,removed,pct_of_original
+Original records,100013,0,100.0
+After removing duplicate app_id,100013,0,100.0
+With >= 100 ratings and valid score,23872,76141,23.9
+With valid released and last_updated dates,23546,326,23.5
+After removing released > last_updated,23539,7,23.5
+After removing last_updated after the snapshot date,23539,0,23.5
+With valid installs and predictors,23539,0,23.5
+With non-negative price,23539,0,23.5
+With price consistent with free flag,23539,0,23.5
+Final eligible apps,23539,0,23.5
+In genres with enough apps (modelled),22164,1375,22.2
