@@ -6,80 +6,75 @@ app_age,0.03035569494103054,0.007857014984995586,0.08927798209176205,Games,All g
 content_rating,0.02194196079323425,0.003078516656383324,0.06453266797422919,Games,All genres,group,rating,True,[],Useful - interpret
 contains_ads,0.017473131283600528,0.005341293408863993,0.05138956313979008,Games,All genres,group,rating,True,[],Useful - interpret
 price,0.012782663747346833,0.002769315450795903,0.03759460711861745,Games,All genres,group,rating,True,[],Useful - interpret
-app_age,0.07061227634675193,0.0095034528232319,0.24723619920569634,Games,All genres,group,install,True,[],Useful - interpret
-days_since_update,0.06285225172644375,0.011693297139989837,0.22006586718798518,Games,All genres,group,install,True,[],Useful - interpret
-genre,0.056255909167914744,0.00910505637458299,0.1969699588388344,Games,All genres,group,install,True,[],Useful - interpret
-contains_ads,0.03323753358915334,0.006213641781412475,0.11637525230316317,Games,All genres,group,install,True,[],Useful - interpret
-offers_iap,0.02645365847761439,0.007228169619315301,0.0926227324123332,Games,All genres,group,install,True,[],Useful - interpret
-content_rating,0.019771626160713502,0.00547350951585698,0.0692267967695333,Games,All genres,group,install,True,[],Useful - interpret
-price,0.016423288288391534,0.0018791089753554468,0.05750319328245425,Games,All genres,group,install,True,[],Useful - interpret
-app_age,0.06413435264327402,0.01754484259972851,0.3883677062734105,Games,Action,genre,install,False,[],Useful - interpret
-days_since_update,0.05636074811924929,0.028841510990264902,0.3412943854391866,Games,Action,genre,install,False,[],Useful - interpret
-offers_iap,0.02328371926548577,0.027487041279001298,0.14099533669494455,Games,Action,genre,install,False,[],Useful - interpret
-content_rating,0.021359402350664962,0.01980749643455171,0.1293425715924584,Games,Action,genre,install,False,[],Useful - interpret
-contains_ads,-0.0021726856776741466,0.007528133075901478,0.0,Games,Action,genre,install,False,[],Useful - interpret
-contains_ads,0.10845317791723326,0.03659940517030944,0.47312729775608525,Games,Adventure,genre,install,True,[],Useful - interpret
-app_age,0.05489578722278564,0.04409219659511045,0.23948302821269868,Games,Adventure,genre,install,True,[],Useful - interpret
-days_since_update,0.03647161315461813,0.02477840156710063,0.15910751633132023,Games,Adventure,genre,install,True,[],Useful - interpret
-offers_iap,0.024244991947528327,0.01607231375530181,0.10576884646945309,Games,Adventure,genre,install,True,[],Useful - interpret
-price,0.005160641036696218,0.005739217806492601,0.022513311230442666,Games,Adventure,genre,install,True,[],Useful - interpret
-content_rating,-0.0023919601656359315,0.028075751951122885,0.0,Games,Adventure,genre,install,True,[],Useful - interpret
+app_age,0.06363186916365243,0.007602233393048096,0.3246538133939684,Games,All genres,group,install,True,[],Useful - interpret
+days_since_update,0.037580212740304195,0.007785822433406901,0.1917366177460258,Games,All genres,group,install,True,[],Useful - interpret
+contains_ads,0.02626550279420455,0.0053352899253821225,0.13400825333163893,Games,All genres,group,install,True,[],Useful - interpret
+offers_iap,0.02579152561246343,0.007628648884216757,0.13158999182939976,Games,All genres,group,install,True,[],Useful - interpret
+genre,0.025512501188247282,0.007616360727464754,0.1301663916029338,Games,All genres,group,install,True,[],Useful - interpret
+price,0.01616456401356791,0.0030141383581784647,0.08247262602578728,Games,All genres,group,install,True,[],Useful - interpret
+content_rating,0.0010529673851517262,0.0036106944565709414,0.005372306070245908,Games,All genres,group,install,True,[],Useful - interpret
+content_rating,0.05264789918511379,0.02074880211916228,0.26858618197098727,Games,Action,genre,install,False,[],Useful - interpret
+offers_iap,0.04544196174835434,0.024960768714163566,0.23182469189032964,Games,Action,genre,install,False,[],Useful - interpret
+app_age,0.044421880733874514,0.021582342959114,0.2266206919355186,Games,Action,genre,install,False,[],Useful - interpret
+days_since_update,0.04373171380237556,0.023752521535104876,0.22309976699980247,Games,Action,genre,install,False,[],Useful - interpret
+contains_ads,0.009775188522923351,0.009080674758615223,0.04986866720336208,Games,Action,genre,install,False,[],Useful - interpret
+app_age,0.18516946879763801,0.025422446867652455,0.30772951826119066,Games,Adventure,genre,install,True,[],Useful - interpret
+contains_ads,0.1504865159218177,0.020981408969239175,0.25009059727894334,Games,Adventure,genre,install,True,[],Useful - interpret
+days_since_update,0.12114406810420182,0.03796793892495971,0.20132695719210503,Games,Adventure,genre,install,True,[],Useful - interpret
+content_rating,0.08161056716760029,0.03519156862611739,0.13562700526485783,Games,Adventure,genre,install,True,[],Useful - interpret
+offers_iap,0.0580464611544502,0.019947328658256727,0.09646627839790903,Games,Adventure,genre,install,True,[],Useful - interpret
+price,0.0052709228622542185,0.0037350690420130247,0.008759643604994113,Games,Adventure,genre,install,True,[],Useful - interpret
 offers_iap,0.06886353480298371,0.020053754004521245,0.4174444884375176,Games,Arcade,genre,rating,False,[],Useful - interpret
 days_since_update,0.05726995494066772,0.04007068697550494,0.34716526114211144,Games,Arcade,genre,rating,False,[],Useful - interpret
 app_age,0.03883104257234081,0.012956579189276164,0.2353902504203711,Games,Arcade,genre,rating,False,[],Useful - interpret
 contains_ads,0.0,0.0,0.0,Games,Arcade,genre,rating,False,[],Useful - interpret
 content_rating,0.0,0.0,0.0,Games,Arcade,genre,rating,False,[],Useful - interpret
-app_age,0.06127651715424761,0.05905580692554194,0.4840446592008958,Games,Board,genre,install,False,[],Useful - interpret
-days_since_update,0.041254934836728714,0.05149831342655165,0.3258871718040403,Games,Board,genre,install,False,[],Useful - interpret
-offers_iap,0.024061241450592408,0.01156449460846313,0.19006816899506393,Games,Board,genre,install,False,[],Useful - interpret
-contains_ads,-0.008704528062958534,0.03439685738957203,0.0,Games,Board,genre,install,False,[],Useful - interpret
-content_rating,-0.04272890212179707,0.02174189312997736,0.0,Games,Board,genre,install,False,[],Useful - interpret
-app_age,0.05956262724769139,0.019829335555032843,0.3314850274968547,Games,Casual,genre,install,False,[],Useful - interpret
-days_since_update,0.04701362109171419,0.02604515859487149,0.26164580376057245,Games,Casual,genre,install,False,[],Useful - interpret
-contains_ads,0.03787834413687764,0.01787571641710069,0.21080507237421897,Games,Casual,genre,install,False,[],Useful - interpret
-offers_iap,0.03158143453311922,0.015852076489314314,0.17576076104008498,Games,Casual,genre,install,False,[],Useful - interpret
-content_rating,0.00364818888857365,0.013634958760997498,0.02030333532826876,Games,Casual,genre,install,False,[],Useful - interpret
-contains_ads,0.09157752751811302,0.041171749240245324,0.32314691111177035,Games,Educational,genre,install,False,[],Useful - interpret
-days_since_update,0.08127625405265575,0.06327229865997276,0.2867971123009021,Games,Educational,genre,install,False,[],Useful - interpret
-offers_iap,0.07236000642343518,0.0245739559389619,0.25533461316845507,Games,Educational,genre,install,False,[],Useful - interpret
-app_age,0.038179072556575405,0.03714408345877025,0.13472136341887253,Games,Educational,genre,install,False,[],Useful - interpret
-content_rating,-0.004841035157843255,0.006467799387651137,0.0,Games,Educational,genre,install,False,[],Useful - interpret
+app_age,0.048132018752507576,0.026374687555361688,0.6007980715961314,Games,Casual,genre,install,False,[],Useful - interpret
+days_since_update,0.03096702895740181,0.021087118047987807,0.386539600101425,Games,Casual,genre,install,False,[],Useful - interpret
+contains_ads,0.0010144230684437205,0.011264670958227078,0.012662328302443496,Games,Casual,genre,install,False,[],Useful - interpret
+content_rating,-0.006667804788460563,0.009266372762701135,0.0,Games,Casual,genre,install,False,[],Useful - interpret
+offers_iap,-0.009914527311900715,0.01699055889348945,0.0,Games,Casual,genre,install,False,[],Useful - interpret
+offers_iap,0.08167224476838825,0.013453179629147001,0.28224538109892106,Games,Educational,genre,install,False,[],Useful - interpret
+days_since_update,0.07508269144731175,0.032244741625560465,0.25947300605702955,Games,Educational,genre,install,False,[],Useful - interpret
+contains_ads,0.06832927537491432,0.032455332017038284,0.23613434922839824,Games,Educational,genre,install,False,[],Useful - interpret
+app_age,0.06428188698076974,0.0362870541359281,0.2221472636156511,Games,Educational,genre,install,False,[],Useful - interpret
+content_rating,-0.0016708277513904136,0.00454779920726929,0.0,Games,Educational,genre,install,False,[],Useful - interpret
 offers_iap,0.06406966568300675,0.017631807097679687,0.5992463297255659,Games,Puzzle,genre,rating,True,[],Useful - interpret
 days_since_update,0.03082727481592775,0.026543504516618247,0.2883288228829594,Games,Puzzle,genre,rating,True,[],Useful - interpret
 contains_ads,0.007483185094205813,0.004715298121789414,0.06999055098158978,Games,Puzzle,genre,rating,True,[],Useful - interpret
 content_rating,0.0023235958689896254,0.003929556609825323,0.021732691772525185,Games,Puzzle,genre,rating,True,[],Useful - interpret
 price,0.002213355046871701,0.0036232835145756257,0.020701604637359802,Games,Puzzle,genre,rating,True,[],Useful - interpret
 app_age,-0.0012951400253290335,0.02168771862462595,0.0,Games,Puzzle,genre,rating,True,[],Useful - interpret
-app_age,0.07819619613604549,0.02868496147494806,0.3777990076023884,Games,Puzzle,genre,install,True,[],Useful - interpret
-days_since_update,0.07562992870925374,0.021016628952452095,0.3654002806183102,Games,Puzzle,genre,install,True,[],Useful - interpret
-contains_ads,0.03193494857447794,0.016824483560491234,0.154291288776764,Games,Puzzle,genre,install,True,[],Useful - interpret
-content_rating,0.015088659482794897,0.013124762032392394,0.07289971712604282,Games,Puzzle,genre,install,True,[],Useful - interpret
-price,0.006128566570206001,0.00408425692842822,0.029609705876494724,Games,Puzzle,genre,install,True,[],Useful - interpret
-offers_iap,-0.013848278519607609,0.013380042964990077,0.0,Games,Puzzle,genre,install,True,[],Useful - interpret
-price,0.12181641701965487,0.040105632064376215,0.501326602828742,Games,Role Playing,genre,install,True,[],Useful - interpret
-app_age,0.06844920912059464,0.026191354149197172,0.2816977408652983,Games,Role Playing,genre,install,True,[],Useful - interpret
-contains_ads,0.021958570997706883,0.013488956735586706,0.09036890158637602,Games,Role Playing,genre,install,True,[],Useful - interpret
-days_since_update,0.019891555331471928,0.035569729291087704,0.08186224897501115,Games,Role Playing,genre,install,True,[],Useful - interpret
-content_rating,0.010872384071310059,0.028507450847765906,0.0447445057445726,Games,Role Playing,genre,install,True,[],Useful - interpret
-offers_iap,-0.0010060903312209657,0.0114801269845623,0.0,Games,Role Playing,genre,install,True,[],Useful - interpret
-app_age,0.14003258484762715,0.02123787721726975,0.42487462173432017,Games,Simulation,genre,install,True,[],Useful - interpret
-days_since_update,0.09829612086692249,0.023723032863535373,0.2982414929834268,Games,Simulation,genre,install,True,[],Useful - interpret
-price,0.05823644018312825,0.010210463834551552,0.1766959134610251,Games,Simulation,genre,install,True,[],Useful - interpret
-content_rating,0.019631521904367365,0.011198014219513483,0.0595642467948662,Games,Simulation,genre,install,True,[],Useful - interpret
-offers_iap,0.013388997437314249,0.0150925845131896,0.04062372502636173,Games,Simulation,genre,install,True,[],Useful - interpret
-contains_ads,-0.0018006909838339136,0.00919105800280896,0.0,Games,Simulation,genre,install,True,[],Useful - interpret
+days_since_update,0.04884307627511093,0.02040403828988488,0.5462835417580124,Games,Puzzle,genre,install,True,[],Useful - interpret
+app_age,0.0240174717423865,0.022426549700347076,0.2686225055441408,Games,Puzzle,genre,install,True,[],Useful - interpret
+contains_ads,0.013197347161483724,0.008660366447683981,0.14760523085355165,Games,Puzzle,genre,install,True,[],Useful - interpret
+price,0.0033518573424429323,0.0038299623119339926,0.03748872184429512,Games,Puzzle,genre,install,True,[],Useful - interpret
+offers_iap,-0.0010448985759837909,0.013192506684514587,0.0,Games,Puzzle,genre,install,True,[],Useful - interpret
+content_rating,-0.0025930367056329175,0.008979911733885824,0.0,Games,Puzzle,genre,install,True,[],Useful - interpret
+price,0.09269014337170065,0.02750125716344348,0.4654525858912825,Games,Role Playing,genre,install,True,[],Useful - interpret
+content_rating,0.03939197945161091,0.026430762612123473,0.19781066284040807,Games,Role Playing,genre,install,True,[],Useful - interpret
+app_age,0.03176511354724922,0.026207076213399932,0.15951161260379965,Games,Role Playing,genre,install,True,[],Useful - interpret
+days_since_update,0.015710503246481388,0.018756591271891214,0.07889182275189725,Games,Role Playing,genre,install,True,[],Useful - interpret
+offers_iap,0.013282779113144128,0.008501626992797894,0.0667007694792631,Games,Role Playing,genre,install,True,[],Useful - interpret
+contains_ads,0.006299299548427009,0.03692361528972069,0.031632546433349465,Games,Role Playing,genre,install,True,[],Useful - interpret
+app_age,0.11263304863825022,0.02405556063010432,0.40192590949490825,Games,Simulation,genre,install,True,[],Useful - interpret
+offers_iap,0.04994838553855319,0.013900829704460169,0.1782385412461228,Games,Simulation,genre,install,True,[],Useful - interpret
+days_since_update,0.047080094353212344,0.01803774639460267,0.16800317465254871,Games,Simulation,genre,install,True,[],Useful - interpret
+price,0.03258297885230544,0.006716531273497144,0.11627087757632479,Games,Simulation,genre,install,True,[],Useful - interpret
+content_rating,0.029195988843414532,0.016210894440776842,0.10418455783063567,Games,Simulation,genre,install,True,[],Useful - interpret
+contains_ads,0.008792865141272898,0.011074961654489682,0.03137693919945988,Games,Simulation,genre,install,True,[],Useful - interpret
 content_rating,0.1263430754155021,0.04083184571010171,0.47824985836365635,Games,Strategy,genre,rating,True,[],Useful - interpret
 days_since_update,0.08576447161483342,0.030474660890159537,0.3246465725765862,Games,Strategy,genre,rating,True,[],Useful - interpret
 offers_iap,0.03903488694055923,0.057261891425186465,0.14775981263056387,Games,Strategy,genre,rating,True,[],Useful - interpret
 price,0.009163056087597921,0.010259992675656615,0.03468516388144096,Games,Strategy,genre,rating,True,[],Useful - interpret
 contains_ads,0.0038724771818700486,0.02117226599459265,0.014658592547752742,Games,Strategy,genre,rating,True,[],Useful - interpret
 app_age,-0.006977475907172537,0.024008274387909232,0.0,Games,Strategy,genre,rating,True,[],Useful - interpret
-app_age,0.11559460350247848,0.0334312429146426,0.47799607863059174,Games,Strategy,genre,install,True,[],Useful - interpret
-days_since_update,0.0918637536531498,0.025306400440290363,0.3798664702677994,Games,Strategy,genre,install,True,[],Useful - interpret
-offers_iap,0.02122710094114092,0.012152939266983282,0.08777633819509188,Games,Strategy,genre,install,True,[],Useful - interpret
-content_rating,0.010532790963825417,0.013456997501405079,0.043554219878753526,Games,Strategy,genre,install,True,[],Useful - interpret
-price,0.002613449294849629,0.014665038386938483,0.010806893027763387,Games,Strategy,genre,install,True,[],Useful - interpret
-contains_ads,-0.0010436125291802822,0.012727596802418605,0.0,Games,Strategy,genre,install,True,[],Useful - interpret
+app_age,0.09797123766706813,0.05415162554832309,0.6735380625439582,Games,Strategy,genre,install,True,[],Useful - interpret
+days_since_update,0.026915238292355443,0.0342990586421419,0.18503836313620134,Games,Strategy,genre,install,True,[],Useful - interpret
+contains_ads,0.013170302153410432,0.027547733566840687,0.09054391887618629,Games,Strategy,genre,install,True,[],Useful - interpret
+price,0.007400833142319185,0.015557235031221686,0.05087965544365416,Games,Strategy,genre,install,True,[],Useful - interpret
+content_rating,-0.004057795119445706,0.011995764626970044,0.0,Games,Strategy,genre,install,True,[],Useful - interpret
+offers_iap,-0.015120788364579618,0.026920243058618197,0.0,Games,Strategy,genre,install,True,[],Useful - interpret
 genre,0.15666692600259713,0.009761143283219765,0.46794583533777273,Nongames,All genres,group,rating,True,[],Useful - interpret
 contains_ads,0.06851428370038394,0.006277817368968012,0.20464417434356136,Nongames,All genres,group,rating,True,[],Useful - interpret
 days_since_update,0.040671365825371064,0.003223301876549738,0.12148062607142687,Nongames,All genres,group,rating,True,[],Useful - interpret
@@ -87,114 +82,101 @@ app_age,0.03842385866504857,0.003684532518787157,0.1147675843184579,Nongames,All
 offers_iap,0.01452144782139042,0.002210846819893424,0.04337387095334833,Nongames,All genres,group,rating,True,[],Useful - interpret
 content_rating,0.010722591444683372,0.0023170082914115513,0.03202713003052627,Nongames,All genres,group,rating,True,[],Useful - interpret
 price,0.005276663669680159,0.0008569390854088461,0.015760778944906514,Nongames,All genres,group,rating,True,[],Useful - interpret
-days_since_update,0.08233637518451345,0.004793020154517664,0.2532822953821454,Nongames,All genres,group,install,True,[],Useful - interpret
-app_age,0.07277544873673403,0.009749280450069972,0.22387107353461247,Nongames,All genres,group,install,True,[],Useful - interpret
-genre,0.06911990287357275,0.004052057365024823,0.21262592161941932,Nongames,All genres,group,install,True,[],Useful - interpret
-contains_ads,0.04847073122933963,0.004312451964136445,0.149105155978828,Nongames,All genres,group,install,True,[],Useful - interpret
-offers_iap,0.030562607669642194,0.003385875259221956,0.09401637376048742,Nongames,All genres,group,install,True,[],Useful - interpret
-content_rating,0.013814934097991154,0.0022411124462225285,0.04249735564689282,Nongames,All genres,group,install,True,[],Useful - interpret
-price,0.007997499447885465,0.001785327738002966,0.02460182407761459,Nongames,All genres,group,install,True,[],Useful - interpret
-app_age,0.04567841883122627,0.015278534335626166,0.3759207330355068,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
-offers_iap,0.035098439882334145,0.011818498881497469,0.28885043717734815,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
-days_since_update,0.02458478916867568,0.01926394390695304,0.20232600432075518,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
-contains_ads,0.01614912504688512,0.014154160261324248,0.13290282546638982,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
-content_rating,-0.001003053666906406,0.011652143125562302,0.0,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
-app_age,0.15415654164797207,0.012316832473176349,0.4882870953455365,Nongames,Education,genre,install,True,[],Useful - interpret
-days_since_update,0.11118163923606753,0.025655301785927162,0.3521651374503893,Nongames,Education,genre,install,True,[],Useful - interpret
-offers_iap,0.02054281717639579,0.014989693322492852,0.06506887364003505,Nongames,Education,genre,install,True,[],Useful - interpret
-price,0.015076840463169022,0.0026972811918676907,0.04775552537731505,Nongames,Education,genre,install,True,[],Useful - interpret
-content_rating,0.013526424570220002,0.006066357313480965,0.042844620754957805,Nongames,Education,genre,install,True,[],Useful - interpret
-contains_ads,0.0012245547664615608,0.015745125851303398,0.003878747431766306,Nongames,Education,genre,install,True,[],Useful - interpret
-days_since_update,0.057179374332424995,0.01826929315804285,0.3798818433576931,Nongames,Entertainment,genre,install,False,[],Useful - interpret
-app_age,0.04402420213031568,0.021742007442999266,0.29248300200676103,Nongames,Entertainment,genre,install,False,[],Useful - interpret
-content_rating,0.024890863324761574,0.015738358453181108,0.1653670952676514,Nongames,Entertainment,genre,install,False,[],Useful - interpret
-contains_ads,0.016525229908635735,0.01563269122712408,0.10978844859521898,Nongames,Entertainment,genre,install,False,[],Useful - interpret
-offers_iap,0.007899170127921329,0.01687322931945077,0.05247961077267555,Nongames,Entertainment,genre,install,False,[],Useful - interpret
-days_since_update,0.05928444670691885,0.026830990358201648,0.7070518508919746,Nongames,Finance,genre,install,False,[],Useful - interpret
-app_age,0.02456293539402482,0.03156676898633081,0.29294814910802536,Nongames,Finance,genre,install,False,[],Useful - interpret
-contains_ads,-0.0015459878256451954,0.020633163748359065,0.0,Nongames,Finance,genre,install,False,[],Useful - interpret
-content_rating,-0.0021516885758065874,0.00401650869237996,0.0,Nongames,Finance,genre,install,False,[],Useful - interpret
-offers_iap,-0.005615940358017035,0.013185107717519861,0.0,Nongames,Finance,genre,install,False,[],Useful - interpret
-days_since_update,0.11574965394400896,0.03763861788282477,0.514682390611676,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
-app_age,0.09913686439497106,0.03285722639748396,0.44081339879625775,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
-contains_ads,0.010008788077946145,0.018607175917365028,0.044504210592066225,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
-offers_iap,-0.002542373386086838,0.013740274716754344,0.0,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
-content_rating,-0.007147436752215464,0.013418885482982625,0.0,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
-contains_ads,0.07049925471545146,0.019181529704722432,0.31663927710872863,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
-app_age,0.06832529318094376,0.018903225135695895,0.3068751794380928,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
-days_since_update,0.059523814097287464,0.03682129819834293,0.2673443505550789,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
-offers_iap,0.015480508720869363,0.01734048415804638,0.06952892070186836,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
-content_rating,0.008819612313796955,0.007691310712275409,0.03961227219623134,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
-app_age,0.07408063320340556,0.05146900261842791,0.34271688832997804,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
-days_since_update,0.05980209511011758,0.02357522737418151,0.27666053954315695,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
-contains_ads,0.04169542485292843,0.032559383182237965,0.19289422410788937,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
-offers_iap,0.03064150579984031,0.01661359020179975,0.14175582830984074,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
-content_rating,0.009937279095302893,0.008260345144487015,0.045972519709134775,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
-days_since_update,0.15984327449442914,0.031046416210721694,0.5003707178096848,Nongames,Music & Audio,genre,rating,False,[],Useful - interpret
-contains_ads,0.09271985467110064,0.01916839944700681,0.2902486850555931,Nongames,Music & Audio,genre,rating,False,[],Useful - interpret
-app_age,0.025809176574146275,0.03467264313471542,0.08079261544990782,Nongames,Music & Audio,genre,rating,False,[],Useful - interpret
-offers_iap,0.022134890025881416,0.011846477752179785,0.06929069018336911,Nongames,Music & Audio,genre,rating,False,[],Useful - interpret
-content_rating,0.01894250183890006,0.009152235008208382,0.059297291501445276,Nongames,Music & Audio,genre,rating,False,[],Useful - interpret
-days_since_update,0.10253529625241535,0.01918193439211996,0.4171678586640025,Nongames,Music & Audio,genre,install,False,[],Useful - interpret
-offers_iap,0.06287425582740772,0.014587999762166634,0.25580575301643504,Nongames,Music & Audio,genre,install,False,[],Useful - interpret
-app_age,0.04058396146539196,0.00924134835694889,0.16511703695615101,Nongames,Music & Audio,genre,install,False,[],Useful - interpret
-content_rating,0.028939322050251338,0.010309452145466443,0.11774048012863587,Nongames,Music & Audio,genre,install,False,[],Useful - interpret
-contains_ads,0.010856225385379364,0.008387160427932278,0.044168871234775524,Nongames,Music & Audio,genre,install,False,[],Useful - interpret
-days_since_update,0.16258336068684578,0.020787133903256996,0.49139341480890125,Nongames,News & Magazines,genre,install,False,[],Useful - interpret
-app_age,0.08384791503599734,0.05219452584692609,0.2534226941802841,Nongames,News & Magazines,genre,install,False,[],Useful - interpret
-content_rating,0.0593670565976467,0.02975431900504251,0.17943152697440337,Nongames,News & Magazines,genre,install,False,[],Useful - interpret
-contains_ads,0.025063571374481487,0.01553392541517976,0.07575236403641118,Nongames,News & Magazines,genre,install,False,[],Useful - interpret
-offers_iap,-0.006970236544366165,0.040060915484295544,0.0,Nongames,News & Magazines,genre,install,False,[],Useful - interpret
+days_since_update,0.05930367169911462,0.005710078006611175,0.2709927935954142,Nongames,All genres,group,install,True,[],Useful - interpret
+app_age,0.04648073220271977,0.006771480421524346,0.212397362711075,Nongames,All genres,group,install,True,[],Useful - interpret
+genre,0.046321339421325214,0.003938417854736585,0.2116690048561313,Nongames,All genres,group,install,True,[],Useful - interpret
+contains_ads,0.027100786358712103,0.0038524089659173867,0.12383917544332304,Nongames,All genres,group,install,True,[],Useful - interpret
+offers_iap,0.023687212292294445,0.0041987039972199445,0.10824058018101333,Nongames,All genres,group,install,True,[],Useful - interpret
+content_rating,0.009695281738691424,0.0027692589793931965,0.04430335268940556,Nongames,All genres,group,install,True,[],Useful - interpret
+price,0.006249532516993994,0.0010196906647335722,0.0285577305236375,Nongames,All genres,group,install,True,[],Useful - interpret
+app_age,0.04661144338828056,0.020061292849988636,0.36885609372357014,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
+days_since_update,0.03425719038146282,0.026905352650901156,0.2710916570592207,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
+offers_iap,0.02787630540883528,0.012972170724021376,0.22059701165858947,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
+content_rating,0.017622617658403745,0.01191908104699089,0.13945523755861958,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
+contains_ads,-0.008808987037431121,0.013291770507763414,0.0,Nongames,Books & Reference,genre,install,False,[],Useful - interpret
+days_since_update,0.05183047712002129,0.028231507979243384,0.3508076950617949,Nongames,Communication,genre,install,False,[],Useful - interpret
+contains_ads,0.049783968377881314,0.025166312416038537,0.33695617266327516,Nongames,Communication,genre,install,False,[],Useful - interpret
+app_age,0.019475813018545656,0.035130250663840554,0.13181945168417722,Nongames,Communication,genre,install,False,[],Useful - interpret
+offers_iap,0.01625791823335928,0.012832692811665193,0.11003955855433874,Nongames,Communication,genre,install,False,[],Useful - interpret
+content_rating,0.010397946980150374,0.009351921836805218,0.07037712203641402,Nongames,Communication,genre,install,False,[],Useful - interpret
+app_age,0.07497420004049118,0.017022726582583712,0.518918817293344,Nongames,Education,genre,install,True,[],Useful - interpret
+days_since_update,0.049443820097161764,0.014837513153486241,0.34221543722276926,Nongames,Education,genre,install,True,[],Useful - interpret
+price,0.01011309880452522,0.003246013309532073,0.06999577545316583,Nongames,Education,genre,install,True,[],Useful - interpret
+offers_iap,0.009483456476948027,0.010810488510022259,0.06563783296404656,Nongames,Education,genre,install,True,[],Useful - interpret
+content_rating,0.00046698420430981715,0.008218663619180734,0.0032321370666742767,Nongames,Education,genre,install,True,[],Useful - interpret
+contains_ads,-0.010610727327822856,0.009855958412118736,0.0,Nongames,Education,genre,install,True,[],Useful - interpret
+days_since_update,0.050831362367058576,0.018148523411109792,0.32045653058162704,Nongames,Entertainment,genre,install,False,[],Useful - interpret
+app_age,0.048649765690011816,0.017716891054137953,0.3067030746501002,Nongames,Entertainment,genre,install,False,[],Useful - interpret
+content_rating,0.022974765215605937,0.0138711281317028,0.1448399808518955,Nongames,Entertainment,genre,install,False,[],Useful - interpret
+contains_ads,0.019637427947197715,0.01153024357036139,0.12380038103373407,Nongames,Entertainment,genre,install,False,[],Useful - interpret
+offers_iap,0.016528387237119812,0.013773936486175031,0.10420003288264328,Nongames,Entertainment,genre,install,False,[],Useful - interpret
+days_since_update,0.057358861122736096,0.017008671048487207,0.427775390207721,Nongames,Finance,genre,install,False,[],Useful - interpret
+app_age,0.05377621983717973,0.020288446888477113,0.4010564884738844,Nongames,Finance,genre,install,False,[],Useful - interpret
+offers_iap,0.022951316798691883,0.008249483626533364,0.17116812131839465,Nongames,Finance,genre,install,False,[],Useful - interpret
+content_rating,-8.88351034624868e-05,0.002298146415393603,0.0,Nongames,Finance,genre,install,False,[],Useful - interpret
+contains_ads,-0.0034112242145873358,0.017943700690230355,0.0,Nongames,Finance,genre,install,False,[],Useful - interpret
+app_age,0.09203043227816596,0.050695368917718975,0.45958308531781294,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
+days_since_update,0.06720085126134435,0.022027881784908672,0.33558871553838543,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
+content_rating,0.03457030946950303,0.016509884394893322,0.17263777962450347,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
+contains_ads,0.006446055823677421,0.010180417291155687,0.032190419519298206,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
+offers_iap,-0.005070037018254319,0.008846732888339814,0.0,Nongames,Food & Drink,genre,install,False,[],Useful - interpret
+contains_ads,0.057430143392214396,0.021601984143029693,0.3363285020803271,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
+days_since_update,0.04551153154494393,0.03188190049438428,0.2665294621912374,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
+app_age,0.04000323424436904,0.01874281011431082,0.23427118682070064,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
+offers_iap,0.018889233875758544,0.025152513040508764,0.110621136560493,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
+content_rating,0.008921957115568457,0.007788766788428351,0.052249712347241864,Nongames,Health & Fitness,genre,install,False,[],Useful - interpret
+app_age,0.051411566744701445,0.026199974971059654,0.3323253055080438,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
+days_since_update,0.04714719945485235,0.013398496878491702,0.3047603575375822,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
+contains_ads,0.041425624140505476,0.020232891933955274,0.2677759903081285,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
+content_rating,0.009079735461478795,0.011074032056515134,0.05869157569447424,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
+offers_iap,0.005638407808130269,0.015670537132736213,0.03644677095177121,Nongames,Lifestyle,genre,install,False,[],Useful - interpret
+days_since_update,0.14344211659622524,0.025464884210314797,0.5186072440451399,Nongames,Music & Audio,genre,rating,True,[],Useful - interpret
+contains_ads,0.0678702712155638,0.015653806496254825,0.24538130880192258,Nongames,Music & Audio,genre,rating,True,[],Useful - interpret
+content_rating,0.023088289924958805,0.009649589882852612,0.08347446825121062,Nongames,Music & Audio,genre,rating,True,[],Useful - interpret
+offers_iap,0.019979431380275692,0.011212735355568172,0.07223455768489706,Nongames,Music & Audio,genre,rating,True,[],Useful - interpret
+app_age,0.019553082959372838,0.03504779023875893,0.07069311794032175,Nongames,Music & Audio,genre,rating,True,[],Useful - interpret
+price,0.0026578471797771286,0.0054027687185109405,0.0096093032765081,Nongames,Music & Audio,genre,rating,True,[],Useful - interpret
+days_since_update,0.08487865712261122,0.022678232095471422,0.3433256859074485,Nongames,Music & Audio,genre,install,True,[],Useful - interpret
+offers_iap,0.06395371182110324,0.013952543484954448,0.2586863732491634,Nongames,Music & Audio,genre,install,True,[],Useful - interpret
+app_age,0.06263674537645811,0.026202214815278065,0.25335937558858856,Nongames,Music & Audio,genre,install,True,[],Useful - interpret
+content_rating,0.03384364106486658,0.01796782187128496,0.13689414602090194,Nongames,Music & Audio,genre,install,True,[],Useful - interpret
+contains_ads,0.001418686463918528,0.00987980160803501,0.005738444973379392,Nongames,Music & Audio,genre,install,True,[],Useful - interpret
+price,0.0004934545297311521,0.0,0.001995974260518241,Nongames,Music & Audio,genre,install,True,[],Useful - interpret
 days_since_update,0.19669141865512885,0.023485311363290146,0.5036033044069964,Nongames,Personalization,genre,rating,True,[],Useful - interpret
 app_age,0.17567167180720777,0.02830616892567574,0.44978492207598075,Nongames,Personalization,genre,rating,True,[],Useful - interpret
 content_rating,0.008579068195368323,0.0036803755521558207,0.021965610505335572,Nongames,Personalization,genre,rating,True,[],Useful - interpret
 offers_iap,0.00517806318681101,0.0111371723343967,0.013257770720940653,Nongames,Personalization,genre,rating,True,[],Useful - interpret
 contains_ads,0.0044479434830272165,0.00343936102769182,0.011388392290746549,Nongames,Personalization,genre,rating,True,[],Useful - interpret
 price,-0.00021901570841263983,0.0027405697768410017,0.0,Nongames,Personalization,genre,rating,True,[],Useful - interpret
-days_since_update,0.17148720834017897,0.01962531994782324,0.39445327422302506,Nongames,Personalization,genre,install,True,[],Useful - interpret
-app_age,0.13807070192942547,0.028465327289391128,0.3175889384256355,Nongames,Personalization,genre,install,True,[],Useful - interpret
-offers_iap,0.05764654486361913,0.013729792205527237,0.13259804383771884,Nongames,Personalization,genre,install,True,[],Useful - interpret
-content_rating,0.03502070354301183,0.009433088222091194,0.08055429505116227,Nongames,Personalization,genre,install,True,[],Useful - interpret
-price,0.027674094032012448,0.009633499751730527,0.06365569250173378,Nongames,Personalization,genre,install,True,[],Useful - interpret
-contains_ads,0.004847318170054865,0.011889795415241983,0.011149755960724437,Nongames,Personalization,genre,install,True,[],Useful - interpret
-days_since_update,0.07613361438383721,0.026030373468886862,0.3068375742585959,Nongames,Photography,genre,install,False,[],Useful - interpret
-offers_iap,0.06623423079159856,0.024966001702967196,0.26694057379853764,Nongames,Photography,genre,install,False,[],Useful - interpret
-contains_ads,0.04946996074877781,0.024712145182609984,0.19937635796843786,Nongames,Photography,genre,install,False,[],Useful - interpret
-app_age,0.04000542536580469,0.02333608516735104,0.16123190493150646,Nongames,Photography,genre,install,False,[],Useful - interpret
-content_rating,0.016280273687483228,0.013001988214964736,0.06561358904292214,Nongames,Photography,genre,install,False,[],Useful - interpret
-days_since_update,0.05292828187659591,0.023236276913805906,0.48109556815741955,Nongames,Productivity,genre,install,False,[],Useful - interpret
-app_age,0.04273937906565938,0.020084909917666875,0.3884827756591285,Nongames,Productivity,genre,install,False,[],Useful - interpret
-contains_ads,0.010334267996891716,0.019702628284529084,0.09393410020464125,Nongames,Productivity,genre,install,False,[],Useful - interpret
-offers_iap,0.004014220407872593,0.012865307238107568,0.036487555978810864,Nongames,Productivity,genre,install,False,[],Useful - interpret
-content_rating,-0.00014080752745351254,0.0030734953517315574,0.0,Nongames,Productivity,genre,install,False,[],Useful - interpret
+days_since_update,0.08309183136085675,0.019673584764867563,0.37514689631765463,Nongames,Personalization,genre,install,True,[],Useful - interpret
+app_age,0.054256086774984016,0.020400558080357786,0.24495792458324672,Nongames,Personalization,genre,install,True,[],Useful - interpret
+offers_iap,0.0425147060132932,0.011080796074583633,0.19194738817921778,Nongames,Personalization,genre,install,True,[],Useful - interpret
+price,0.027224587110520403,0.008299449574234044,0.12291484241918685,Nongames,Personalization,genre,install,True,[],Useful - interpret
+content_rating,0.01440424229218032,0.0073647177943190305,0.06503294850069398,Nongames,Personalization,genre,install,True,[],Useful - interpret
+contains_ads,-0.0014638041241761047,0.00733154696598107,0.0,Nongames,Personalization,genre,install,True,[],Useful - interpret
+days_since_update,0.06729848922713659,0.024132042558387155,0.37035273222801185,Nongames,Photography,genre,install,False,[],Useful - interpret
+contains_ads,0.044621953398839696,0.01392269674254959,0.2455606737743471,Nongames,Photography,genre,install,False,[],Useful - interpret
+app_age,0.03633520233263852,0.038097244469648975,0.1999575564695461,Nongames,Photography,genre,install,False,[],Useful - interpret
+offers_iap,0.03345892974500455,0.016346209954419065,0.184129037528095,Nongames,Photography,genre,install,False,[],Useful - interpret
+content_rating,-0.01480824964108456,0.013959666114252537,0.0,Nongames,Photography,genre,install,False,[],Useful - interpret
 days_since_update,0.14370944879430195,0.036753315026200314,0.7215511156688386,Nongames,Shopping,genre,rating,False,[],Useful - interpret
 app_age,0.028364706454501832,0.037728412809177984,0.14241642257747217,Nongames,Shopping,genre,rating,False,[],Useful - interpret
 content_rating,0.015385805752159564,0.013476876277446431,0.0772506289535984,Nongames,Shopping,genre,rating,False,[],Useful - interpret
 contains_ads,0.011350575064952151,0.0042721906126327895,0.05699012953088341,Nongames,Shopping,genre,rating,False,[],Useful - interpret
 offers_iap,0.0003568488546817683,0.0031678782934791293,0.0017917032692076288,Nongames,Shopping,genre,rating,False,[],Useful - interpret
-days_since_update,0.16846039572784502,0.03253378528234946,0.5319664652402354,Nongames,Shopping,genre,install,False,[],Useful - interpret
-app_age,0.13462055750122234,0.051679498915789816,0.42510657661216694,Nongames,Shopping,genre,install,False,[],Useful - interpret
-content_rating,0.007497440199989996,0.015627064215415896,0.023675515804807507,Nongames,Shopping,genre,install,False,[],Useful - interpret
-contains_ads,0.006096447440410791,0.013058196704460396,0.01925144234279008,Nongames,Shopping,genre,install,False,[],Useful - interpret
-offers_iap,0.0,0.0,0.0,Nongames,Shopping,genre,install,False,[],Useful - interpret
-app_age,0.16971903674532718,0.029824004347396384,0.5452201173359924,Nongames,Social,genre,install,False,[],Useful - interpret
-days_since_update,0.10127437357992189,0.03570710303193396,0.3253425597107887,Nongames,Social,genre,install,False,[],Useful - interpret
-contains_ads,0.02013028895002142,0.00983226854168664,0.06466828184870836,Nongames,Social,genre,install,False,[],Useful - interpret
-offers_iap,0.011903837827648473,0.013854569440560916,0.03824091852982909,Nongames,Social,genre,install,False,[],Useful - interpret
-content_rating,0.008257816002894009,0.036156775810229136,0.02652812257468147,Nongames,Social,genre,install,False,[],Useful - interpret
-app_age,0.04734151838135117,0.009816376029554508,0.32582731561148204,Nongames,Tools,genre,install,True,[],Useful - interpret
-contains_ads,0.04625415916503385,0.01296463803546368,0.31834358153045517,Nongames,Tools,genre,install,True,[],Useful - interpret
-days_since_update,0.04085968229112463,0.013782949518011157,0.28121617246014446,Nongames,Tools,genre,install,True,[],Useful - interpret
-price,0.01084098615025711,0.003663087885787616,0.07461293039791839,Nongames,Tools,genre,install,True,[],Useful - interpret
-content_rating,-0.00409704084491142,0.001661059785527323,0.0,Nongames,Tools,genre,install,True,[],Useful - interpret
-offers_iap,-0.006286514036781948,0.00782856389112166,0.0,Nongames,Tools,genre,install,True,[],Useful - interpret
-days_since_update,0.08853529612083273,0.03721684420087204,0.7021805117510229,Nongames,Travel & Local,genre,install,False,[],Useful - interpret
-app_age,0.025493965359354637,0.02991900589454103,0.2021946774556755,Nongames,Travel & Local,genre,install,False,[],Useful - interpret
-contains_ads,0.01205697224346417,0.028155745124191486,0.0956248107933015,Nongames,Travel & Local,genre,install,False,[],Useful - interpret
+days_since_update,0.12761428692353025,0.04255392460514709,0.5621545463637846,Nongames,Shopping,genre,install,False,[],Useful - interpret
+app_age,0.06737049367621903,0.030877134207878267,0.2967742109749309,Nongames,Shopping,genre,install,False,[],Useful - interpret
+content_rating,0.01759339151559211,0.01382089551469371,0.07750076629252808,Nongames,Shopping,genre,install,False,[],Useful - interpret
+contains_ads,0.014431086724571617,0.012414014188461584,0.0635704763687565,Nongames,Shopping,genre,install,False,[],Useful - interpret
+offers_iap,-0.0006352333596915449,0.0024536672196981417,0.0,Nongames,Shopping,genre,install,False,[],Useful - interpret
+days_since_update,0.02714136824154938,0.013557627370811025,0.3356607263930011,Nongames,Tools,genre,install,True,[],Useful - interpret
+app_age,0.024490109442319295,0.013819672284812328,0.3028722742234061,Nongames,Tools,genre,install,True,[],Useful - interpret
+offers_iap,0.012992241460796222,0.009825170995935014,0.16067668981875824,Nongames,Tools,genre,install,True,[],Useful - interpret
+price,0.012426673675438865,0.0027662189232277637,0.15368224164031616,Nongames,Tools,genre,install,True,[],Useful - interpret
+contains_ads,0.0028068445688977568,0.018250874157656128,0.03471260101862455,Nongames,Tools,genre,install,True,[],Useful - interpret
+content_rating,0.0010022916158052425,0.0016148224677804792,0.012395466905893805,Nongames,Tools,genre,install,True,[],Useful - interpret
+days_since_update,0.11288097401026301,0.0373338435631712,0.6481566049404548,Nongames,Travel & Local,genre,install,False,[],Useful - interpret
+app_age,0.02619035950601011,0.03808854017027202,0.15038366428377992,Nongames,Travel & Local,genre,install,False,[],Useful - interpret
+contains_ads,0.024154387530581106,0.017578443731685933,0.13869322047853783,Nongames,Travel & Local,genre,install,False,[],Useful - interpret
+offers_iap,0.010931223663495854,0.0055861952973865914,0.0627665102972274,Nongames,Travel & Local,genre,install,False,[],Useful - interpret
 content_rating,0.0,0.0,0.0,Nongames,Travel & Local,genre,install,False,[],Useful - interpret
-offers_iap,-0.008183507130814565,0.00855883136858435,0.0,Nongames,Travel & Local,genre,install,False,[],Useful - interpret
-app_age,0.10039587479588971,0.032328671699650854,0.33541840456296934,Nongames,Video Players & Editors,genre,install,False,[],Useful - interpret
-days_since_update,0.07882700756108348,0.03136266032344306,0.2633577242726931,Nongames,Video Players & Editors,genre,install,False,[],Useful - interpret
-content_rating,0.054069019599654176,0.025657775268500334,0.18064232546676723,Nongames,Video Players & Editors,genre,install,False,[],Useful - interpret
-contains_ads,0.04577979458914787,0.02997537996835269,0.15294837256541438,Nongames,Video Players & Editors,genre,install,False,[],Useful - interpret
-offers_iap,0.020243646411328465,0.018157012855572936,0.06763317313215608,Nongames,Video Players & Editors,genre,install,False,[],Useful - interpret

@@ -17,15 +17,14 @@ Units by outcome: 21 Below threshold, 8 Useful, 7 Borderline
 
 ## Install tier (classification)
 
-Units by outcome: 28 Useful, 7 Borderline, 1 Below threshold
+Units by outcome: 24 Useful, 8 Borderline, 4 Below threshold
 
-- **Games (all genres)**: gain +0.150 [+0.117, +0.180]; macro-F1 0.442 vs 0.292 for the genre-majority baseline; within-one-tier accuracy 0.846 vs 0.853 for always guessing the majority tier; linear-model gain +0.119; repeated splits: mean +0.171, positive on 100%; **Useful - interpret**
-- **Nongames (all genres)**: gain +0.139 [+0.123, +0.155]; macro-F1 0.389 vs 0.250 for the chance baseline; within-one-tier accuracy 0.832 vs 0.934 for always guessing the majority tier; linear-model gain +0.075; repeated splits: mean +0.138, positive on 100%; **Useful - interpret**
+- **Games (all genres)**: gain +0.111 [+0.081, +0.137]; macro-F1 0.286 vs 0.175 for the genre-majority baseline; within-one-tier accuracy 0.640 vs 0.456 for always guessing the majority tier; linear-model gain +0.081; repeated splits: mean +0.117, positive on 100%; **Useful - interpret**
+- **Nongames (all genres)**: gain +0.097 [+0.084, +0.111]; macro-F1 0.264 vs 0.167 for the chance baseline; within-one-tier accuracy 0.614 vs 0.541 for always guessing the majority tier; linear-model gain +0.058; repeated splits: mean +0.098, positive on 100%; **Useful - interpret**
 
 ## What to do about weaknesses (rule-based, read with the numbers above)
 
 - **For rating, the Random Forest barely beats the linear model** (median gain difference -0.003); say so honestly and consider the linear model as the main interpretable result.
-- Within-one-tier accuracy is mostly BELOW what always guessing the majority tier achieves, because the balanced forest trades exact-tier hits for rare tiers. Do not present within-one accuracy as a strength.
 - 34 unit-task models have <100 test apps ('indicative only'). With ~70 models tested, a few 'Useful' genre results are expected by chance: treat genre-level findings as exploratory.
-- 14 units met the threshold on the main split but were borderline (interval includes 0 or gain not stable across splits): not interpreted.
+- 15 units met the threshold on the main split but were borderline (interval includes 0 or gain not stable across splits): not interpreted.
 - Importance and direction outputs exist only for units marked Useful. Group differences are called real only when they exceed split-to-split noise (see group_comparisons.csv).

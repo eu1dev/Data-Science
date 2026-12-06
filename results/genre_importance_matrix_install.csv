@@ -1,27 +1,23 @@
 unit,app_age,contains_ads,content_rating,days_since_update,offers_iap,price
-Games/Action,0.32,0.005,0.096,0.401,0.178,
-Games/Adventure,0.241,0.299,0.082,0.177,0.19,0.011
-Games/Board,0.414,0.15,0.025,0.258,0.152,
-Games/Casual,0.284,0.239,0.078,0.32,0.079,
-Games/Educational,0.141,0.319,0.003,0.308,0.228,
-Games/Puzzle,0.389,0.152,0.031,0.38,0.025,0.022
-Games/Role Playing,0.166,0.04,0.033,0.137,0.013,0.612
-Games/Simulation,0.382,0.015,0.069,0.285,0.08,0.169
-Games/Strategy,0.486,0.079,0.071,0.157,0.168,0.04
-Nongames/Books & Reference,0.438,0.023,0.039,0.323,0.177,
-Nongames/Education,0.446,0.029,0.014,0.396,0.074,0.041
-Nongames/Entertainment,0.313,0.054,0.179,0.279,0.175,
-Nongames/Finance,0.218,0.099,0.004,0.629,0.051,
-Nongames/Food & Drink,0.43,0.173,0.037,0.328,0.032,
-Nongames/Health & Fitness,0.288,0.489,0.079,0.094,0.051,
-Nongames/Lifestyle,0.483,0.294,0.016,0.208,0.0,
-Nongames/Music & Audio,0.253,0.121,0.072,0.264,0.29,
-Nongames/News & Magazines,0.269,0.069,0.087,0.557,0.019,
-Nongames/Personalization,0.279,0.025,0.079,0.412,0.127,0.079
-Nongames/Photography,0.266,0.169,0.014,0.25,0.301,
-Nongames/Productivity,0.501,0.178,0.0,0.269,0.05,
-Nongames/Shopping,0.428,0.012,0.03,0.528,0.002,
-Nongames/Social,0.426,0.023,0.27,0.231,0.049,
-Nongames/Tools,0.335,0.265,0.01,0.271,0.074,0.045
-Nongames/Travel & Local,0.144,0.366,0.047,0.427,0.016,
-Nongames/Video Players & Editors,0.413,0.231,0.206,0.082,0.068,
+Games/Action,0.316,0.019,0.143,0.319,0.203,
+Games/Adventure,0.273,0.264,0.077,0.225,0.159,0.002
+Games/Casual,0.296,0.251,0.048,0.303,0.101,
+Games/Educational,0.184,0.347,0.0,0.29,0.179,
+Games/Puzzle,0.334,0.177,0.039,0.404,0.024,0.022
+Games/Role Playing,0.12,0.098,0.113,0.085,0.054,0.53
+Games/Simulation,0.416,0.037,0.145,0.161,0.136,0.104
+Games/Strategy,0.436,0.278,0.065,0.089,0.11,0.022
+Nongames/Books & Reference,0.425,0.079,0.051,0.348,0.097,
+Nongames/Communication,0.132,0.228,0.201,0.27,0.17,
+Nongames/Education,0.449,0.019,0.058,0.315,0.109,0.05
+Nongames/Entertainment,0.296,0.073,0.141,0.222,0.269,
+Nongames/Finance,0.321,0.146,0.001,0.421,0.111,
+Nongames/Food & Drink,0.431,0.048,0.022,0.489,0.01,
+Nongames/Health & Fitness,0.187,0.485,0.03,0.195,0.102,
+Nongames/Lifestyle,0.203,0.232,0.0,0.456,0.109,
+Nongames/Music & Audio,0.25,0.154,0.096,0.24,0.256,0.004
+Nongames/Personalization,0.25,0.024,0.09,0.381,0.151,0.105
+Nongames/Photography,0.265,0.115,0.045,0.378,0.197,
+Nongames/Shopping,0.244,0.018,0.066,0.662,0.011,
+Nongames/Tools,0.285,0.316,0.008,0.295,0.001,0.096
+Nongames/Travel & Local,0.273,0.112,0.0,0.597,0.018,

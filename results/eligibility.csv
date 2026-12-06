@@ -21,8 +21,8 @@ Nongames,Personalization,1472,77,1395,True,Eligible
 Nongames,Education,1449,32,1417,True,Eligible
 Nongames,Entertainment,1389,10,1379,False,Eligible
 Nongames,Finance,1090,7,1083,False,Eligible
-Nongames,Music & Audio,1078,21,1057,False,Eligible
-Nongames,Productivity,836,26,810,False,Eligible
+Nongames,Music & Audio,1078,21,1057,True,Eligible
+Nongames,Productivity,836,26,810,True,Eligible
 Nongames,Books & Reference,835,17,818,False,Eligible
 Nongames,Lifestyle,811,4,807,False,Eligible
 Nongames,Health & Fitness,790,8,782,False,Eligible
