@@ -1,0 +1,4 @@
+results/cache/
+results_test/
+.venv/
+__pycache__/

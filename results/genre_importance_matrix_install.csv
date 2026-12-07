@@ -1,0 +1,23 @@
+unit,app_age,contains_ads,content_rating,days_since_update,offers_iap,price
+Games/Action,0.316,0.019,0.143,0.319,0.203,
+Games/Adventure,0.273,0.264,0.077,0.225,0.159,0.002
+Games/Casual,0.296,0.251,0.048,0.303,0.101,
+Games/Educational,0.184,0.347,0.0,0.29,0.179,
+Games/Puzzle,0.334,0.177,0.039,0.404,0.024,0.022
+Games/Role Playing,0.12,0.098,0.113,0.085,0.054,0.53
+Games/Simulation,0.416,0.037,0.145,0.161,0.136,0.104
+Games/Strategy,0.436,0.278,0.065,0.089,0.11,0.022
+Nongames/Books & Reference,0.425,0.079,0.051,0.348,0.097,
+Nongames/Communication,0.132,0.228,0.201,0.27,0.17,
+Nongames/Education,0.449,0.019,0.058,0.315,0.109,0.05
+Nongames/Entertainment,0.296,0.073,0.141,0.222,0.269,
+Nongames/Finance,0.321,0.146,0.001,0.421,0.111,
+Nongames/Food & Drink,0.431,0.048,0.022,0.489,0.01,
+Nongames/Health & Fitness,0.187,0.485,0.03,0.195,0.102,
+Nongames/Lifestyle,0.203,0.232,0.0,0.456,0.109,
+Nongames/Music & Audio,0.25,0.154,0.096,0.24,0.256,0.004
+Nongames/Personalization,0.25,0.024,0.09,0.381,0.151,0.105
+Nongames/Photography,0.265,0.115,0.045,0.378,0.197,
+Nongames/Shopping,0.244,0.018,0.066,0.662,0.011,
+Nongames/Tools,0.285,0.316,0.008,0.295,0.001,0.096
+Nongames/Travel & Local,0.273,0.112,0.0,0.597,0.018,

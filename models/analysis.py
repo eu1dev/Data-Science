@@ -1,0 +1,118 @@
+"""Step 4: feature importance, stability checks and direction of relationships.
+
+These functions are only applied to a unit's Random Forest when it beat its baseline
+(see `status` in modeling.evaluate_unit). Everything here describes PREDICTIVE
+patterns, not causes.
+"""
+import numpy as np
+import pandas as pd
+from sklearn.inspection import permutation_importance
+
+import config as cfg
+import modeling as md
+
+
+def _scoring(task):
+    return "r2" if task == "rating" else "f1_macro"
+
+
+def permutation_table(fit, test, features, task, seed, n_repeats=None):
+    """Permutation importance on HELD-OUT data.
+
+    importance = how much worse the score gets when one column is shuffled
+    (rating: drop in R2; install: drop in macro-F1). Bigger = more useful.
+    Shuffling the raw `genre` column shuffles all its dummy columns together.
+    """
+    r = permutation_importance(fit, test[features], md._target(test, task),
+                               scoring=_scoring(task), n_repeats=n_repeats or cfg.PERM_REPEATS,
+                               random_state=seed, n_jobs=1)
+    t = pd.DataFrame({"feature": features, "importance": r.importances_mean,
+                      "importance_sd": r.importances_std})
+    pos = t["importance"].clip(lower=0)
+    t["share"] = pos / pos.sum() if pos.sum() > 0 else 0.0
+    return t.sort_values("importance", ascending=False).reset_index(drop=True)
+
+
+def repeated_splits(df, task, features, best_params, with_importance, n_seeds=None):
+    """Re-evaluate the TUNED linear model and Random Forest on several different 80:20 splits.
+
+    One split can be lucky. For every split we record each model's gain over the reference
+    baseline (same definition as the main test), so we can see how often and by how much it
+    holds. When `with_importance`, the forest's permutation importance is also recorded per
+    split, which shows how much importances move just because of which apps are in the test set.
+    Returns (importance table or None, per-split gain table).
+    """
+    imps, perf = [], []
+    for s in range(n_seeds or cfg.STABILITY_SEEDS):
+        seed = cfg.SEED + 1 + s
+        split, _ = md.prepare_split(df, task, seed)
+        if split is None:
+            break
+        train, test = split
+        ytr, yte = md._target(train, task), md._target(test, task)
+        classes = np.unique(ytr) if task == "install" else None
+        p_train = md.class_shares(ytr, classes) if task == "install" else None
+        base = md.baseline_predictions(task, train, test, features)
+        specs = md.model_specs(task, features, seed)
+        for name in (md.LINEAR[task], md.PRIMARY):
+            est = specs[name][0].set_params(**best_params[name]).fit(train[features], ytr)
+            gain, ref, _ = md.point_gain(task, yte, est.predict(test[features]), base, classes, p_train)
+            perf.append({"seed": seed, "model": name, "gain": gain, "reference": ref})
+            if with_importance and name == md.PRIMARY:
+                imps.append(permutation_table(est, test, features, task, seed, n_repeats=5).assign(seed=seed))
+    return (pd.concat(imps, ignore_index=True) if imps else None), pd.DataFrame(perf)
+
+
+def summarise_stability(imp_long):
+    g = imp_long.groupby("feature")
+    t = pd.DataFrame({"share_mean": g["share"].mean(), "share_sd": g["share"].std().fillna(0),
+                      "importance_mean": g["importance"].mean(),
+                      "importance_sd_across_splits": g["importance"].std().fillna(0)})
+    t["avg_rank"] = imp_long.assign(rk=imp_long.groupby("seed")["importance"].rank(ascending=False)) \
+        .groupby("feature")["rk"].mean()
+    return t.sort_values("share_mean", ascending=False).reset_index()
+
+
+def compare_groups(stab_a, stab_b, label_a, label_b):
+    """Feature-by-feature comparison of importance SHARES between two units.
+
+    'differs' only when the gap exceeds 2x the combined split-to-split spread.
+    Shares (not raw importances) are compared because the two units have different
+    overall predictability. Features missing from one unit (e.g. genre) are skipped.
+    """
+    m = stab_a.merge(stab_b, on="feature", suffixes=("_a", "_b"))
+    m["gap"] = m["share_mean_a"] - m["share_mean_b"]
+    m["noise"] = np.sqrt(m["share_sd_a"] ** 2 + m["share_sd_b"] ** 2)
+    m["differs"] = m["gap"].abs() > 2 * m["noise"].clip(lower=0.01)   # floor avoids "infinite precision"
+    out = m[["feature", "share_mean_a", "share_mean_b", "gap", "noise", "differs"]].copy()
+    out.columns = ["feature", "share_a", "share_b", "gap", "split_noise", "differs"]
+    return out.assign(label_a=label_a, label_b=label_b)
+
+
+def binary_effects(fit, train, test, features, task):
+    """Average change in the model's estimate when a flag is switched 0 -> 1 (others unchanged).
+
+    rating: change in predicted score. install: change in expected install tier index.
+    For `price`: paid (median paid price in training data) versus free.
+    This is a partial-dependence style check of direction, averaged over the test apps.
+    """
+    out = []
+    Xte = test[features]
+
+    def est(X):
+        if task == "rating":
+            return fit.predict(X)
+        return fit.predict_proba(X) @ np.asarray(fit.classes_, float)
+
+    for col in [c for c in md.BINARY if c in features]:
+        X1, X0 = Xte.copy(), Xte.copy()
+        X1[col], X0[col] = 1, 0
+        out.append({"feature": col, "contrast": "yes vs no", "mean_change": float((est(X1) - est(X0)).mean())})
+    if "price" in features:
+        paid = train.loc[train["price"] > 0, "price"]
+        if len(paid):
+            X1, X0 = Xte.copy(), Xte.copy()
+            X1["price"], X0["price"] = float(paid.median()), 0.0
+            out.append({"feature": "price", "contrast": f"paid ({paid.median():.2f}) vs free",
+                        "mean_change": float((est(X1) - est(X0)).mean())})
+    return pd.DataFrame(out)
