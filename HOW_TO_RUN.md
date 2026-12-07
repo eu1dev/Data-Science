@@ -56,8 +56,8 @@ It holds two kinds of settings.
 | `N_BOOT`, `PERM_REPEATS`, `STABILITY_SEEDS` | 300, 10, 5 | confidence intervals, importance repeats, repeated splits |
 | `MIN_CLASS_N` | 10 | an install tier needs at least this many apps in a unit |
 | `TUNE_MAX_ROWS`, `N_TREES` | 8,000, 200 | tuning subsample size, forest size |
-| `MIN_R2_GAIN_GROUP`, `MIN_R2_GAIN_GENRE` | 0.03, 0.05 | required rating gain (pending group approval) |
-| `MIN_F1_GAIN`, `MIN_SPLIT_AGREEMENT` | 0.05, 0.8 | required install gain, share of repeated splits that must be positive (pending) |
+| `MIN_R2_GAIN_GROUP`, `MIN_R2_GAIN_GENRE` | 0.03, 0.05 | required rating gain (approved 2026-12-07) |
+| `MIN_F1_GAIN`, `MIN_SPLIT_AGREEMENT` | 0.05, 0.8 | required install gain, share of repeated splits that must be positive (approved 2026-12-07) |
 
 If any value changes, rerun with `--fresh` (section 5) and update every document that quotes numbers.
 
