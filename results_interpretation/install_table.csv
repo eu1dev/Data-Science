@@ -1,0 +1,52 @@
+category,genre,Ads,In-app purchases,Free vs paid,Content rating,App age,Update recency
+Games,All genres,Higher (+0.43) [#4],Higher (+0.18) [#5],Lower (-0.70) [#6],direction not tested [#7],direction not tested [#1],direction not tested [#3]
+Nongames,All genres,Higher (+0.29) [#4],Higher (+0.31) [#5],Lower (-0.64) [#7],direction not tested [#6],direction not tested [#2],direction not tested [#1]
+Games,Action,No clear link (+0.09) [#5],Higher (+0.39) [#3],Untestable (price not modelled),direction not tested [#4],direction not tested [#2],direction not tested [#1]
+Games,Adventure,Higher (+0.73) [#1],Higher (+0.18) [#3],No clear link (-0.08) [#6],direction not tested [#5],direction not tested [#2],direction not tested [#4]
+Games,Arcade,Limited,Limited,Limited,Limited,Limited,Limited
+Games,Board,Higher (+0.29) [#4],Higher (+0.12) [#3],Untestable (price not modelled),direction not tested [#5],direction not tested [#1],direction not tested [#2]
+Games,Card,Limited,Limited,Limited,Limited,Limited,Limited
+Games,Casual,Higher (+0.68) [#3],Higher (+0.10) [#4],Untestable (price not modelled),direction not tested [#5],direction not tested [#2],direction not tested [#1]
+Games,Educational,Higher (+0.55) [#1],Higher (+0.29) [#3],Untestable (price not modelled),direction not tested [#5],direction not tested [#4],direction not tested [#2]
+Games,Puzzle,Higher (+0.39) [#3],Higher (+0.15) [#5],Lower (-0.22) [#6],direction not tested [#4],direction not tested [#1],direction not tested [#2]
+Games,Role Playing,No clear link (+0.05) [#4],No clear link (-0.02) [#6],Lower (-1.39) [#1],direction not tested [#5],direction not tested [#2],direction not tested [#3]
+Games,Simulation,Higher (+0.17) [#6],Higher (+0.11) [#4],Lower (-1.06) [#3],direction not tested [#5],direction not tested [#1],direction not tested [#2]
+Games,Strategy,Higher (+0.12) [#4],Higher (+0.12) [#2],Lower (-0.54) [#6],direction not tested [#5],direction not tested [#1],direction not tested [#3]
+Nongames,Art & Design,Limited,Limited,Limited,Limited,Limited,Limited
+Nongames,Books & Reference,Higher (+0.10) [#5],Higher (+0.28) [#3],Untestable (price not modelled),direction not tested [#4],direction not tested [#1],direction not tested [#2]
+Nongames,Business,Limited,Limited,Limited,Limited,Limited,Limited
+Nongames,Communication,Limited,Limited,Limited,Limited,Limited,Limited
+Nongames,Education,No clear link (+0.07) [#5],Higher (+0.25) [#3],Lower (-0.50) [#4],direction not tested [#6],direction not tested [#1],direction not tested [#2]
+Nongames,Entertainment,Higher (+0.23) [#5],Higher (+0.39) [#4],Untestable (price not modelled),direction not tested [#3],direction not tested [#1],direction not tested [#2]
+Nongames,Finance,Lower (-0.20) [#3],Lower (-0.16) [#4],Untestable (price not modelled),direction not tested [#5],direction not tested [#2],direction not tested [#1]
+Nongames,Food & Drink,Higher (+0.16) [#3],No clear link (-0.01) [#5],Untestable (price not modelled),direction not tested [#4],direction not tested [#1],direction not tested [#2]
+Nongames,Health & Fitness,Higher (+0.69) [#1],No clear link (+0.06) [#5],Untestable (price not modelled),direction not tested [#4],direction not tested [#2],direction not tested [#3]
+Nongames,Lifestyle,Higher (+0.41) [#2],Higher (+0.11) [#5],Untestable (price not modelled),direction not tested [#4],direction not tested [#1],direction not tested [#3]
+Nongames,Maps & Navigation,Limited,Limited,Limited,Limited,Limited,Limited
+Nongames,Medical,Limited,Limited,Limited,Limited,Limited,Limited
+Nongames,Music & Audio,Higher (+0.30) [#4],Higher (+0.98) [#1],Untestable (price not modelled),direction not tested [#5],direction not tested [#3],direction not tested [#2]
+Nongames,News & Magazines,Higher (+0.14) [#4],Higher (+0.16) [#5],Untestable (price not modelled),direction not tested [#3],direction not tested [#2],direction not tested [#1]
+Nongames,Personalization,Higher (+0.15) [#6],Higher (+0.69) [#3],Lower (-0.57) [#5],direction not tested [#4],direction not tested [#2],direction not tested [#1]
+Nongames,Photography,Higher (+0.53) [#4],Higher (+0.48) [#1],Untestable (price not modelled),direction not tested [#5],direction not tested [#2],direction not tested [#3]
+Nongames,Productivity,Higher (+0.28) [#3],No clear link (+0.08) [#4],Untestable (price not modelled),direction not tested [#5],direction not tested [#1],direction not tested [#2]
+Nongames,Shopping,No clear link (+0.05) [#4],No clear link (-0.00) [#5],Untestable (price not modelled),direction not tested [#3],direction not tested [#2],direction not tested [#1]
+Nongames,Social,No clear link (+0.04) [#5],Higher (+0.17) [#4],Untestable (price not modelled),direction not tested [#2],direction not tested [#1],direction not tested [#3]
+Nongames,Sports,Limited,Limited,Limited,Limited,Limited,Limited
+Nongames,Tools,Higher (+0.60) [#3],Higher (+0.15) [#4],Lower (-0.35) [#5],direction not tested [#6],direction not tested [#1],direction not tested [#2]
+Nongames,Travel & Local,Higher (+0.23) [#2],Lower (-0.23) [#5],Untestable (price not modelled),direction not tested [#4],direction not tested [#3],direction not tested [#1]
+Nongames,Video Players & Editors,Higher (+0.30) [#2],Higher (+0.15) [#5],Untestable (price not modelled),direction not tested [#3],direction not tested [#1],direction not tested [#4]
+Games,Casino,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Games,Music,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Games,Racing,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Games,Sports,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Games,Trivia,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Games,Word,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Nongames,Auto & Vehicles,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Nongames,Beauty,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Nongames,Comics,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Nongames,Dating,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Nongames,Events,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Nongames,House & Home,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Nongames,Libraries & Demo,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Nongames,Parenting,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
+Nongames,Weather,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data,Insufficient data
