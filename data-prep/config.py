@@ -19,7 +19,7 @@ MIN_CLASS_N = 10
 TUNE_MAX_ROWS = 8_000
 N_TREES = 200
 
-# Pass rules (PENDING group approval)
+# Pass rules (approved 2026-12-07)
 MIN_R2_GAIN_GROUP = 0.03
 MIN_R2_GAIN_GENRE = 0.05
 MIN_F1_GAIN = 0.05

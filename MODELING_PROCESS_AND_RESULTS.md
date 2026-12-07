@@ -146,7 +146,7 @@ Non-games installs macro-F1 0.248 vs 0.264), so there is no sign of overfitting.
 
 ### Step 6: What counts as "passing"
 
-Fixed before the final run (the pass rules are still **pending group approval**):
+Fixed before the final run (the pass rules were approved on 2026-12-07):
 
 | Outcome | Gain measured as | Required |
 |---|---|---|
@@ -267,7 +267,7 @@ included** (see section 7).
 3. **Small genres:** wide uncertainty; exploratory only. The top install tiers are small inside single genres, and tiers with under 10 apps are dropped there.
 4. **Rating noise:** apps with about 100 ratings have noisy average scores, which limits how well any model can do.
 5. **Genre dominates ratings** in the group models. Always mention that app characteristics add to it.
-6. **Choices made after looking at data** (disclosed for transparency): the rating baseline was changed from "best of mean and median" to the plan's mean and then to the stronger genre-mean baseline, and the pass thresholds were revised after the first real run. The final pass rules in Step 6 were fixed before the final run but are still **pending group approval**.
+6. **Choices made after looking at data** (disclosed for transparency): the rating baseline was changed from "best of mean and median" to the plan's mean and then to the stronger genre-mean baseline, and the pass thresholds were revised after the first real run. The final pass rules in Step 6 were fixed before the final run and were approved on 2026-12-07.
 7. **Earlier drafts are superseded.** Before the team's six-tier config was merged, a four-tier draft reported larger install gains (about +0.15 and +0.14), and an early draft judged ratings against the weak overall-mean baseline ("+9.8% MAE"). Use only the numbers in this document.
 
 ## 7. Changes from the original plan
