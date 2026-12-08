@@ -88,6 +88,44 @@ def confusion_table(fit, test, features):
                          for i in labels for j in labels])
 
 
+def split_scores(df, task, features, best_params):
+    """Actual test scores of every baseline and model on the repeated splits (same seeds as repeated_splits)."""
+    out = []
+    for s in range(cfg.STABILITY_SEEDS):
+        seed = cfg.SEED + 1 + s
+        split, _ = md.prepare_split(df, task, seed)
+        if split is None:
+            break
+        train, test = split
+        ytr, yte = md._target(train, task), md._target(test, task)
+        preds = md.baseline_predictions(task, train, test, features)
+        specs = md.model_specs(task, features, seed)
+        for name in (md.LINEAR[task], md.PRIMARY):
+            preds[name] = specs[name][0].set_params(**best_params[name]).fit(train[features], ytr).predict(test[features])
+        classes = np.unique(ytr) if task == "install" else None
+        for name, p in preds.items():
+            m = md.reg_metrics(yte, p) if task == "rating" else md.clf_metrics(yte, p, classes)
+            out += [{"seed": seed, "model": name, "metric": k, "value": v} for k, v in m.items()]
+        if task == "install":
+            chance = md.chance_macro_f1(md.class_shares(ytr, classes), md.class_shares(yte, classes))
+            out.append({"seed": seed, "model": "Baseline-chance", "metric": "macro_f1", "value": chance})
+    g = pd.DataFrame(out).groupby(["model", "metric"], sort=False)["value"]
+    return g.agg(mean="mean", sd="std", n_splits="count").reset_index()
+
+
+def rating_errors(fit, train, test, features):
+    """Test-set rating errors of the forest, by the app's ACTUAL score, next to the genre-mean baseline."""
+    y = md._target(test, "rating")
+    pred = fit.predict(test[features])
+    base = md.baseline_predictions("rating", train, test, features)["Baseline-genre-mean"]
+    d = pd.DataFrame({"actual": y, "predicted": pred, "error": np.abs(pred - y), "base_error": np.abs(base - y)})
+    d["actual_score"] = pd.cut(y, [0, 3.0, 3.5, 4.0, 4.5, 5.01], right=False,
+                               labels=["below 3.0", "3.0 to <3.5", "3.5 to <4.0", "4.0 to <4.5", "4.5 and up"])
+    g = d.groupby("actual_score", observed=False)
+    return g.agg(n_apps=("actual", "size"), mean_actual=("actual", "mean"), mean_predicted=("predicted", "mean"),
+                 mae_forest=("error", "mean"), mae_genre_mean=("base_error", "mean")).reset_index()
+
+
 def summarise_stability(imp_long):
     g = imp_long.groupby("feature")
     t = pd.DataFrame({"share_mean": g["share"].mean(), "share_sd": g["share"].std().fillna(0),

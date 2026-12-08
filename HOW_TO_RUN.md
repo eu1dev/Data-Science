@@ -118,8 +118,10 @@ Open **`run_report.md`** first (a short auto-written summary of the run), then *
 | `performance_chart.png` | the main chart for the presentation |
 | `confusion_matrix.csv`, `confusion_matrix.png` | actual vs predicted install tier, group models |
 | `sensitivity_min_samples_leaf.csv` | cross-validated score as one forest setting changes, group models |
+| `split_scores.csv` | mean and SD of each baseline's and model's scores over the repeated splits, group models |
+| `rating_error_by_score.csv` | rating error by the app's actual score, group models |
 
-If you ran the pipeline before these last two outputs were added, run it once with `--fresh`.
+If you ran the pipeline before these report outputs were added, run it once with `--fresh`.
 
 The full explanation of the steps and results is in `MODELING_PROCESS_AND_RESULTS.md`.
 Your numbers should match its tables exactly (same seed, same data, same config).

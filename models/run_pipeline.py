@@ -56,7 +56,7 @@ def run_job(u, task):
     tag = dict(category=u["category"], genre=u["genre"], level=u["level"], task=task,
                price_in_model=u["price_ok"], install_tiers_dropped=str(dropped))
     head = f"{u['category']:8s} {u['genre']:22s} {task:7s}"
-    out = dict(perf=None, imp=None, st=None, st_plain=None, dir=None, sens=None, cm=None)
+    out = dict(perf=None, imp=None, st=None, st_plain=None, dir=None, sens=None, cm=None, scores=None, err=None)
     if not rows:
         return dict(rows=[{**tag, "model": "-", "status": "Inconclusive - too few install tiers"}],
                     msg=head + " inconclusive", **out)
@@ -80,6 +80,9 @@ def run_job(u, task):
         fit = art["fits"][md.PRIMARY]
         out["sens"] = an.leaf_sensitivity(fit, art["train"], art["features"], task,
                                           art["best_params"][md.PRIMARY]).assign(**tag)
+        out["scores"] = an.split_scores(u["df"], task, art["features"], art["best_params"]).assign(**tag)
+        if task == "rating":
+            out["err"] = an.rating_errors(fit, art["train"], art["test"], art["features"]).assign(**tag)
         if task == "install":
             out["cm"] = an.confusion_table(fit, art["test"], art["features"]).assign(**tag)
     if interpret:
@@ -159,10 +162,16 @@ def main():
     extras = [pickle.load(open(path_of(u, t), "rb")) for u, t in jobs if u["level"] == "group"]
     sens = [j["sens"] for j in extras if j.get("sens") is not None]
     cms = [j["cm"] for j in extras if j.get("cm") is not None]
-    if not sens:
-        print("No sensitivity / confusion results in the cache: rerun with --fresh to create them.")
-    else:
+    scores = [j["scores"] for j in extras if j.get("scores") is not None]
+    errs = [j["err"] for j in extras if j.get("err") is not None]
+    if not sens or not scores:
+        print("Some report extras are missing from the cache: rerun with --fresh to create them.")
+    if sens:
         save(sens, "sensitivity_min_samples_leaf.csv")
+    if scores:
+        save(scores, "split_scores.csv")
+    if errs:
+        save(errs, "rating_error_by_score.csv")
     if cms:
         plots.confusion_chart(save(cms, "confusion_matrix.csv"), out / "confusion_matrix.png")
 
