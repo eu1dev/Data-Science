@@ -56,7 +56,7 @@ def run_job(u, task):
     tag = dict(category=u["category"], genre=u["genre"], level=u["level"], task=task,
                price_in_model=u["price_ok"], install_tiers_dropped=str(dropped))
     head = f"{u['category']:8s} {u['genre']:22s} {task:7s}"
-    out = dict(perf=None, imp=None, st=None, st_plain=None, dir=None)
+    out = dict(perf=None, imp=None, st=None, st_plain=None, dir=None, sens=None, cm=None)
     if not rows:
         return dict(rows=[{**tag, "model": "-", "status": "Inconclusive - too few install tiers"}],
                     msg=head + " inconclusive", **out)
@@ -76,6 +76,12 @@ def run_job(u, task):
     msg = (f"{head} n={rf['n_train'] + rf['n_test']:6d} gain vs {rf['reference'].replace('Baseline-', '')}"
            f"={rf['gain']:+.3f}  {rf['status']}")
     out["perf"] = perf.assign(**tag)
+    if u["level"] == "group":   # report extras: hyperparameter sensitivity and confusion matrix
+        fit = art["fits"][md.PRIMARY]
+        out["sens"] = an.leaf_sensitivity(fit, art["train"], art["features"], task,
+                                          art["best_params"][md.PRIMARY]).assign(**tag)
+        if task == "install":
+            out["cm"] = an.confusion_table(fit, art["test"], art["features"]).assign(**tag)
     if interpret:
         fit, feats = art["fits"][md.PRIMARY], art["features"]
         st = an.summarise_stability(imp_long)
@@ -149,6 +155,16 @@ def main():
         df = pd.concat(frames, ignore_index=True) if frames else pd.DataFrame()
         df.to_csv(out / name, index=False)
         return df
+
+    extras = [pickle.load(open(path_of(u, t), "rb")) for u, t in jobs if u["level"] == "group"]
+    sens = [j["sens"] for j in extras if j.get("sens") is not None]
+    cms = [j["cm"] for j in extras if j.get("cm") is not None]
+    if not sens:
+        print("No sensitivity / confusion results in the cache: rerun with --fresh to create them.")
+    else:
+        save(sens, "sensitivity_min_samples_leaf.csv")
+    if cms:
+        plots.confusion_chart(save(cms, "confusion_matrix.csv"), out / "confusion_matrix.png")
 
     res = pd.DataFrame(results)
     res.to_csv(out / "model_results.csv", index=False)

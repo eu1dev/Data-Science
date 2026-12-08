@@ -102,8 +102,8 @@ switching the characteristic from no to yes (paid vs free for price) raises the 
 ## Quick check that it works
 
 Open `results_interpretation/install_table.csv`. For the row `Nongames / All genres`, the **Ads** cell
-should read `Higher (+0.29) [#4]` (when run on the current `results/`). In `results/direction_of_effects.csv`
-the matching row (`Nongames`, `All genres`, `install`, `contains_ads`) has `mean_change` 0.294.
+should read `Higher (+0.47) [#4]` (when run on the current `results/`). In `results/direction_of_effects.csv`
+the matching row (`Nongames`, `All genres`, `install`, `contains_ads`) has `mean_change` 0.471.
 
 Also open the three PNGs: labels should be readable and the heatmap cells should show numbers.
 

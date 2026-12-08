@@ -54,3 +54,25 @@ def performance_chart(res, path):
     fig.tight_layout(rect=(0, 0.04, 1, 0.97))
     fig.savefig(path, dpi=150)
     plt.close(fig)
+
+
+def confusion_chart(cm, path):
+    """Group install models: each row shows how the apps of one actual tier were predicted."""
+    cats = list(cm["category"].unique())
+    fig, axes = plt.subplots(1, len(cats), figsize=(6 * len(cats), 5.2), squeeze=False)
+    for ax, cat in zip(axes[0], cats):
+        m = cm[cm["category"] == cat].pivot(index="actual", columns="predicted", values="n_apps")
+        m = m.reindex(index=cfg.TIER_LABELS, columns=cfg.TIER_LABELS)
+        share = m.div(m.sum(axis=1).replace(0, np.nan), axis=0).to_numpy(float)
+        ax.imshow(share, cmap="Blues", vmin=0, vmax=1)
+        for (i, j), v in np.ndenumerate(share):
+            if not np.isnan(v):
+                ax.text(j, i, f"{v:.2f}", ha="center", va="center", fontsize=9, color="white" if v > 0.5 else "black")
+        ax.set_xticks(range(len(cfg.TIER_LABELS)), cfg.TIER_LABELS)
+        ax.set_yticks(range(len(cfg.TIER_LABELS)), cfg.TIER_LABELS)
+        ax.set_xlabel("Predicted tier")
+        ax.set_ylabel("Actual tier")
+        ax.set_title(f"{cat}: share of each actual tier")
+    fig.tight_layout()
+    fig.savefig(path, dpi=150)
+    plt.close(fig)

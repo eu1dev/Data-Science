@@ -116,6 +116,10 @@ Open **`run_report.md`** first (a short auto-written summary of the run), then *
 | `genre_importance_matrix_*.csv` | genre-by-feature importance tables |
 | `data_funnel.csv`, `eligibility.csv` | how many apps survived each filter, which genres qualified |
 | `performance_chart.png` | the main chart for the presentation |
+| `confusion_matrix.csv`, `confusion_matrix.png` | actual vs predicted install tier, group models |
+| `sensitivity_min_samples_leaf.csv` | cross-validated score as one forest setting changes, group models |
+
+If you ran the pipeline before these last two outputs were added, run it once with `--fresh`.
 
 The full explanation of the steps and results is in `MODELING_PROCESS_AND_RESULTS.md`.
 Your numbers should match its tables exactly (same seed, same data, same config).

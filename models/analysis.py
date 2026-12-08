@@ -6,7 +6,10 @@ patterns, not causes.
 """
 import numpy as np
 import pandas as pd
+from sklearn.base import clone
 from sklearn.inspection import permutation_importance
+from sklearn.metrics import confusion_matrix
+from sklearn.model_selection import KFold, StratifiedKFold, cross_val_score
 
 import config as cfg
 import modeling as md
@@ -61,6 +64,28 @@ def repeated_splits(df, task, features, best_params, with_importance, n_seeds=No
             if with_importance and name == md.PRIMARY:
                 imps.append(permutation_table(est, test, features, task, seed, n_repeats=5).assign(seed=seed))
     return (pd.concat(imps, ignore_index=True) if imps else None), pd.DataFrame(perf)
+
+
+def leaf_sensitivity(fit, train, features, task, best_params):
+    """Cross-validated score of the tuned forest as ONLY min_samples_leaf changes (training data only)."""
+    folds = KFold if task == "rating" else StratifiedKFold
+    cv = folds(cfg.CV_FOLDS, shuffle=True, random_state=cfg.SEED)
+    out = []
+    for leaf in [5, 10, 20, 50, 100]:
+        est = clone(fit).set_params(m__min_samples_leaf=leaf)
+        s = cross_val_score(est, train[features], md._target(train, task), cv=cv,
+                            scoring=_scoring(task), n_jobs=-1)
+        out.append({"min_samples_leaf": leaf, "metric": _scoring(task), "cv_mean": s.mean(),
+                    "cv_sd": s.std(ddof=1), "chosen": leaf == best_params["m__min_samples_leaf"]})
+    return pd.DataFrame(out)
+
+
+def confusion_table(fit, test, features):
+    """Test-set counts: one row per (actual tier, predicted tier)."""
+    labels = list(range(len(cfg.TIER_LABELS)))
+    counts = confusion_matrix(md._target(test, "install"), fit.predict(test[features]), labels=labels)
+    return pd.DataFrame([{"actual": cfg.TIER_LABELS[i], "predicted": cfg.TIER_LABELS[j], "n_apps": int(counts[i, j])}
+                         for i in labels for j in labels])
 
 
 def summarise_stability(imp_long):
